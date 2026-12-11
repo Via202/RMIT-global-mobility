@@ -1,0 +1,12 @@
+{
+  "renewal": [
+    {"id":"passport","group":"prepare","description":["Check that your passport is available for review.","Kiểm tra hộ chiếu để sẵn sàng đối chiếu."]},
+    {"id":"trc","group":"prepare","description":["Locate your current card if you hold one.","Chuẩn bị thẻ hiện tại nếu bạn đang có thẻ."]},
+    {"id":"photo","group":"prepare","description":["Ask Global Mobility which photo specifications apply.","Hỏi Global Mobility về quy cách ảnh áp dụng."]},
+    {"id":"health","group":"conditional","description":["Confirm whether a health check applies to your case.","Xác nhận trường hợp của bạn có cần khám sức khỏe hay không."]},
+    {"id":"address","group":"conditional","description":["Confirm what proof of address is accepted for your case.","Xác nhận giấy tờ chứng minh địa chỉ phù hợp với hồ sơ của bạn."]},
+    {"id":"police","group":"conditional","description":["Prepare this only if Global Mobility requests it.","Chỉ chuẩn bị khi Global Mobility yêu cầu."]},
+    {"id":"family","group":"conditional","when":{"family":"yes"},"description":["Ask which supporting documents apply to each accompanying family member.","Hỏi giấy tờ hỗ trợ nào áp dụng cho từng người thân đi cùng."],"guidanceKey":"familyDesc"}
+  ],
+  "repatriation": []
+}

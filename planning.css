@@ -1,0 +1,37 @@
+.planning-main { max-width: 84rem; margin-inline: auto; padding: clamp(1.2rem, 4vw, 4rem) var(--page-margin); }
+.planning-intro { margin-bottom: clamp(1.5rem, 4vw, 3rem); }
+.planning-intro h1 { font: var(--weight-bold) var(--type-headline)/var(--leading-headline) var(--font-feature); margin-bottom: .4rem; }
+.planning-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: clamp(1rem, 3vw, 2rem); align-items: start; }
+.planning-card { border: 1px solid var(--line); border-radius: var(--radius); padding: clamp(1rem, 3vw, 2rem); min-width: 0; }
+.planning-card h2 { font: var(--weight-bold) var(--type-section)/var(--leading-headline) var(--font-feature); margin-bottom: .65rem; }
+.planning-card h3 { font-size: var(--type-subheading); line-height: var(--leading-compact); }
+.planning-card form { display: grid; gap: .65rem; margin-block: 1rem; }
+.planning-card fieldset { border: 0; padding: 0; margin: .45rem 0; min-width: 0; }
+.planning-card :is(legend,label[for]) { font-weight: var(--weight-bold); }
+.planning-card :is(select,input[type=date],input[type=email]) { font: inherit; color: var(--ink); width: 100%; min-width: 0; min-height: 44px; border: 1px solid var(--rmit-blue-75); border-radius: var(--radius); background: white; padding: .45rem .6rem; }
+.planning-card input:is([type=radio],[type=checkbox]) { accent-color: var(--blue); width: 1.05rem; height: 1.05rem; flex: none; }
+.planning-journeys,.planning-options,.planning-controls { display: flex; flex-wrap: wrap; gap: .45rem .85rem; }
+.planning-options label,.planning-journeys label,.planning-check { display: flex; align-items: baseline; gap: .35rem; }
+.planning-journeys label { padding: .35rem .6rem; border: 1px solid var(--line); border-radius: var(--radius); }
+.planning-journeys label:has(input:checked) { background: var(--blue); color: white; }
+.planning-journeys input:focus-visible { outline-color: currentColor; }
+.planning-preview,.planning-notice { background: var(--support); border-radius: var(--radius); padding: .85rem; overflow-wrap: anywhere; }
+.planning-preview dl { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1.15fr); gap: .35rem .75rem; margin: .6rem 0 0; }
+.planning-preview dt { font-weight: var(--weight-bold); }
+.planning-preview dd { margin: 0; }
+.planning-card button:disabled { background: var(--muted); cursor: not-allowed; }
+.planning-card [role=status]:empty { display: none; }
+.planning-card [role=status] { overflow-wrap: anywhere; }
+#checklist-result progress { width: 100%; accent-color: var(--red); }
+.planning-group { margin: 1rem 0; }
+.planning-group ul { list-style: none; margin: .5rem 0; padding: 0; }
+.planning-group li { border-top: 1px solid var(--line); padding: .6rem 0; break-inside: avoid; }
+.planning-group li p,.planning-group details { padding-inline-start: 1.65rem; }
+.planning-controls { margin-block: .75rem; }
+#planning-action .action { margin: .75rem .75rem .75rem 0; }
+@media (max-width: 850px) { .planning-grid { grid-template-columns: 1fr; } }
+@media print {
+ body[data-page=planning] :is(.site-header,.planning-intro,.planning-grid > section:not(#checklist-card),.planning-controls,#checklist-form,#planning-action) { display: none; }
+ .planning-main,.planning-card { padding: 0; border: 0; }
+ .planning-grid { display: block; }
+}

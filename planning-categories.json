@@ -1,0 +1,23 @@
+{
+  "renewal": {
+    "days": [30,60,90],
+    "categories": {
+      "work-permit": ["Work Permit expiry","Ngày hết hạn Giấy phép lao động"],
+      "trc": ["Temporary Residence Card expiry","Ngày hết hạn Thẻ tạm trú"],
+      "visa": ["Visa expiry","Ngày hết hạn thị thực"],
+      "documents": ["Document submission deadline","Hạn nộp hồ sơ"],
+      "health": ["Health check appointment","Lịch khám sức khỏe"],
+      "preparation": ["Renewal preparation","Chuẩn bị gia hạn"]
+    }
+  },
+  "repatriation": {
+    "days": [7,14,30,60],
+    "categories": {
+      "last-day": ["Last working day","Ngày làm việc cuối cùng"],
+      "flight": ["Flight departure","Ngày khởi hành chuyến bay"],
+      "immigration": ["Visa / TRC expiry","Ngày hết hạn thị thực / Thẻ tạm trú"],
+      "documents": ["Document preparation deadline","Hạn chuẩn bị hồ sơ"],
+      "preparation": ["Pre-departure preparation","Chuẩn bị trước khi khởi hành"]
+    }
+  }
+}

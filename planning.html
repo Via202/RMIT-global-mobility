@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="referrer" content="no-referrer">
+ <title>Planning Hub | RMIT Global Mobility</title>
+ <link rel="stylesheet" href="site.css">
+ <link rel="stylesheet" href="planning.css">
+ <script src="site-reset.js"></script>
+ <script defer src="translations.js"></script>
+ <script defer src="planning-config.js"></script>
+ <script defer src="planning-dates.js"></script>
+ <script defer src="planning-copy.js"></script>
+ <script defer src="planning.js"></script>
+</head>
+<body data-page="planning">
+<header class="site-header">
+ <div class="site-identity"><a class="site-brand" href="index.html" aria-label="RMIT University"><img src="assets/shared/rmit-lockup.png" width="2048" height="721" alt="RMIT University"></a><span class="site-unit">Global Mobility</span></div>
+ <nav class="site-nav" data-label="nav"><a href="index.html?services=1"  data-t="home"></a><a href="renewal.html"  data-t="renewal"></a>
+ <span class="site-disabled" aria-disabled="true"><span data-t="repatriation"></span> <small data-t="soon"></small></span><a href="planning.html" aria-current="page" data-t="planning">Planning Hub</a><a href="contact.html" data-t="contact"></a></nav>
+ <div class="site-language" role="group" data-label="language"><button type="button" data-language="en" aria-label="English">E</button><span aria-hidden="true">|</span><button type="button" data-language="vi" aria-label="Tiếng Việt">V</button></div>
+ </header>
+<main class="planning-main">
+ <header class="planning-intro"><h1 data-p="title">Planning Hub</h1><p data-p="intro"></p></header>
+ <section id="planning-action" class="planning-card" hidden aria-labelledby="action-title">
+  <h2 id="action-title"></h2><p id="action-status" role="status"></p>
+  <button type="button" class="action" id="action-confirm"></button>
+  <a href="planning.html" data-p="back"></a>
+ </section>
+ <div class="planning-grid">
+  <section class="planning-card" aria-labelledby="reminders-title">
+   <h2 id="reminders-title" data-p="reminders"></h2>
+   <form id="reminder-form" novalidate>
+    <fieldset class="planning-journeys"><legend data-p="journey"></legend>
+     <label><input type="radio" name="journey" value="renewal" checked><span data-p="renewal"></span></label>
+     <label><input type="radio" name="journey" value="repatriation"><span data-p="repatriation"></span></label>
+    </fieldset>
+    <div><h3 id="journey-title"></h3><p data-p="dates"></p></div>
+    <label for="category" data-p="category"></label><select id="category" name="category" required></select>
+    <label for="important-date" data-p="important"></label><input id="important-date" name="important" type="date" aria-describedby="date-status" required>
+    <fieldset><legend data-p="before"></legend><div class="planning-options" id="intervals"></div></fieldset>
+    <p id="date-status" role="status"></p>
+    <label for="reminder-email" data-p="email"></label><input id="reminder-email" name="email" type="email" autocomplete="email" maxlength="254" required aria-describedby="email-status">
+    <p id="email-status" role="status"></p>
+    <label class="planning-check"><input type="checkbox" name="consent" required><span data-p="consent"></span></label>
+    <section class="planning-preview" aria-labelledby="preview-title">
+     <h3 id="preview-title" data-p="preview"></h3>
+     <dl><dt data-p="reason"></dt><dd id="preview-category"></dd><dt data-p="important"></dt><dd id="preview-important"></dd><dt data-p="reminderDate"></dt><dd id="preview-date"></dd><dt data-p="email"></dt><dd id="preview-email"></dd></dl><p id="preview-time"></p>
+    </section>
+    <div><button class="action" type="submit" data-p="set" disabled></button></div>
+   </form>
+   <p id="reminder-status" role="status"></p>
+  </section>
+  <section class="planning-card" id="checklist-card" aria-labelledby="checklist-title">
+   <h2 id="checklist-title" data-p="checklist"></h2><p data-p="checklistIntro"></p>
+   <form id="checklist-form">
+    <fieldset><legend data-p="checkJourney"></legend><div class="planning-options">
+     <label><input type="radio" name="journey" value="renewal" required> <span data-p="renewal"></span></label>
+     <label><input type="radio" name="journey" value="repatriation"> <span data-p="repatriation"></span></label>
+    </div></fieldset>
+    <fieldset><legend data-p="family"></legend><div class="planning-options">
+     <label><input type="radio" name="family" value="yes" required> <span data-p="yes"></span></label>
+     <label><input type="radio" name="family" value="no"> <span data-p="no"></span></label>
+    </div></fieldset>
+    <div><button class="action" type="submit" data-p="generate"></button></div>
+   </form>
+   <div id="checklist-result" hidden>
+    <h3 id="result-heading" tabindex="-1" data-p="result"></h3>
+    <p id="checklist-progress" aria-live="polite"></p><progress id="checklist-bar" value="0" max="100" aria-labelledby="checklist-progress"></progress>
+    <div id="checklist-items"></div>
+    <div class="planning-controls">
+     <button type="button" class="text-action" id="edit" data-p="edit"></button>
+     <button type="button" class="text-action" id="reset" data-p="reset"></button>
+     <button type="button" class="text-action" id="print" data-p="print"></button>
+    </div>
+    <p class="planning-notice"><span data-p="disclaimer"></span> <a href="mailto:mobility@rmit.edu.vn">mobility@rmit.edu.vn</a></p>
+   </div>
+   <p id="checklist-status" role="status"></p>
+  </section>
+ </div>
+</main>
+</body>
+</html>
+
